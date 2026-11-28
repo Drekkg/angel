@@ -1,284 +1,463 @@
+
+
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Angel and the Dead Cowboys</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Gupter:wght@400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+S+Guides:ital@0;1&display=swap"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Angel and the Dead Cowboys</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Gupter:wght@400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+S+Guides:ital@0;1&display=swap"
+    rel="stylesheet" />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
       crossorigin="anonymous"
     />
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/amplitudejs@5.3.2/dist/amplitude.js"></script>
+  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="app.css" />
 
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#"></a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNavDropdown"
-          aria-controls="navbarNavDropdown"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNavDropdown">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="bio.html">Bio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="music.html">Music</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="gallery.html">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="songlist_index.html">Song List</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-    <div>
-      <a class="nav-link" aria-current="page" href="index.html">
-        <h1 class="heading">ANGEL & THE DEAD COWBOYS</h1>
-      </a>
-      <h2 class="heading3">Music</h2>
-      <div class="audio">
-        <h4>All My Life</h4>
-        <audio controls>
-          <source src="assets/audio/All_My_Life_ _HighRes_Aria_Master_(MTB_L1_H1_W2).mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-       <div class="audio">
-        <h4>Heads Along</h4>
-        <audio controls>
-          <source src="assets/audio/Heads_Along_aria.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>I Can't Get Enough</h4>
-        <audio controls>
-          <source src="assets/audio/I_Can't_Get_Enough_HighRes_Aria_Master_(MTB_H1_W1).mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Lady Luck</h4>
-        <audio controls>
-          <source src="assets/audio/Lady_luck_basscut.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Life Lines</h4>
-        <audio controls>
-          <source src="assets/audio/Life_Lines_Tape_HighRes_Aria_Master_(MTB_H1_W1).mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>The Preacher</h4>
-        <audio controls>
-          <source src="assets/audio/Preacher_Tape_O2.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-        <button onclick="playAudio()"></button>
-      </div>
-      <div class="audio">
-        <h4>Runaway</h4>
-        <audio controls>
-          <source src="assets/audio/Runaway_Master.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Saturday Night Salvation</h4>
-        <audio controls>
-          <source src="assets/audio/3-Saturday-Night-salvation_r2_session_24Bit_Aria_Master_(MTB_L1_H1_W1_O1).mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <h2 class="heading3">Live Demos</h2>
-      <div class="audio">
-        <h4>Asteroids</h4>
-        <audio controls>
-          <source src="assets/audio/Asteroids-2_range11.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/amplitudejs@5.3.2/dist/amplitude.js"></script>
+</head>
 
-      <div class="audio">
-        <h4>Can't Stay Outta the Rain</h4>
-        <audio controls>
-          <source src="assets/audio/Can't_Stay_Outta_the_Rain.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Circus Clown</h4>
-        <audio controls>
-          <source src="assets/audio/Circus-Clown_range13.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
 
-      <div class="audio">
-        <h4>Don't Drink the Water</h4>
-        <audio controls>
-          <source src="assets/audio/Don't_Drink_the_Water.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bio.html">Bio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="music.html">Music</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="songlist_index.html">Song List</a>
+          </li>
+        </ul>
       </div>
-      <div class="audio">
-        <h4>Game Changer</h4>
-        <audio controls>
-          <source src="assets/audio/Game_Changers.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Hideaway</h4>
-        <audio controls>
-          <source src="assets/audio/Hideaway.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Lord Help Me Now</h4>
-        <audio controls>
-          <source src="assets/audio/Lord_Help_Me_Now_r2_range6.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-
-      <div class="audio">
-        <h4>Moonlight</h4>
-        <audio controls>
-          <source src="assets/audio/Moonlight_range12.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Push and Pull</h4>
-        <audio controls>
-          <source src="assets/audio/Push-n-Pull_range14.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-
-      <div class="audio">
-        <h4>The Race</h4>
-        <audio controls>
-          <source src="assets/audio/The_Race.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>Toothache</h4>
-        <audio controls>
-          <source src="assets/audio/Toothache.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <div class="audio">
-        <h4>White Walls</h4>
-        <audio controls>
-          <source src="assets/audio/White_Walls.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-
-      <div class="audio">
-        <h4>Wishing Well</h4>
-        <audio controls>
-          <source src="assets/audio/Wishing_Well.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </div>
-      <!-- ...existing code... -->
-
-      <p class="copyright-text">All music copyright Angel and the Dead Cowboys</p>
     </div>
-    <footer>
-      <div class="row">
-        <div class="col-sm-12 text-center">
-          <p class="copyright">2026 &copy; Angel & The Dead Cowboys</p>
-          <ul class="list-inline">
-            <li class="list-inline-item">
-              <a
-                href="https://www.instagram.com/angel.and.the.dead.cowboys/"
-                target="blank"
-                rel="noopener"
-                aria-label="Visit us on Instagram"
-                ><i class="fa-brands fa-instagram"></i
-              ></a>
-            </li>
-            <li class="list-inline-item">
-              <a
-                href="https://api.whatsapp.com/send?phone=+4369910393533"
-                target="blank"
-                rel="noopener"
-                aria-label="Send us a message"
-                ><i class="fa-brands fa-whatsapp"></i
-              ></a>
-            </li>
-          </ul>
+  </nav>
+  
+  <div class="example-container">
+    <div class="left">
+      <div id="white-player">
+        <div class="white-player-top">
+          <div>
+            &nbsp;
+          </div>
+
+          <div class="center">
+            <span class="now-playing">Now Playing</span>
+          </div>
+
+          <div>
+            <img src="https://amplitude-cdn.serversideup.net/img/examples/dynamic-songs/show-playlist.svg"
+              class="show-playlist" />
+          </div>
+        </div>
+
+        <div id="white-player-center">
+          <img data-amplitude-song-info="cover_art_url" class="main-album-art" />
+
+          <div class="song-meta-data">
+            <span data-amplitude-song-info="name" class="song-name"></span>
+            <span data-amplitude-song-info="artist" class="song-artist"></span>
+          </div>
+
+          <div class="time-progress">
+            <div id="progress-container">
+              <input type="range" class="amplitude-song-slider" />
+              <progress id="song-played-progress" class="amplitude-song-played-progress"></progress>
+              <progress id="song-buffered-progress" class="amplitude-buffered-progress" value="0"></progress>
+            </div>
+
+            <div class="time-container">
+              <span class="current-time">
+                <span class="amplitude-current-minutes"></span>:<span class="amplitude-current-seconds"></span>
+              </span>
+              <span class="duration">
+                <span class="amplitude-duration-minutes"></span>:<span class="amplitude-duration-seconds"></span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div id="white-player-controls">
+          <div class="amplitude-shuffle amplitude-shuffle-off" id="shuffle"></div>
+          <div class="amplitude-prev" id="previous"></div>
+          <div class="amplitude-play-pause" id="play-pause"></div>
+          <div class="amplitude-next" id="next"></div>
+          <div class="amplitude-repeat" id="repeat"></div>
+        </div>
+
+        <div id="white-player-playlist-container">
+          <div class="white-player-playlist-top">
+            <div>
+
+            </div>
+            <div>
+              <span class="queue">Queue</span>
+            </div>
+            <div>
+              <img src="https://amplitude-cdn.serversideup.net/img/examples/dynamic-songs/close.svg"
+                class="close-playlist" />
+            </div>
+          </div>
+
+          <div class="white-player-up-next">
+            Up Next
+          </div>
+
+          <div class="white-player-playlist">
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+              data-amplitude-song-index="0">
+              <img src="https://amplitude-cdn.serversideup.net/img/album-art/we-are-to-answer.jpg" />
+
+              <div class="playlist-song-meta">
+                <span class="playlist-song-name">Risin' High (feat Raashan Ahmad)</span>
+                <span class="playlist-artist-album">Ancient Astronauts &bull; We Are to Answer</span>
+              </div>
+            </div>
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+              data-amplitude-song-index="1">
+              <img src="https://amplitude-cdn.serversideup.net/img/album-art/ask-the-dust.jpg" />
+
+              <div class="playlist-song-meta">
+                <span class="playlist-song-name">The Gun</span>
+                <span class="playlist-artist-album">Lorn &bull; Ask The Dust</span>
+              </div>
+            </div>
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+              data-amplitude-song-index="2">
+              <img src="https://amplitude-cdn.serversideup.net/img/album-art/anvil.jpg" />
+
+              <div class="playlist-song-meta">
+                <span class="playlist-song-name">The Gun</span>
+                <span class="playlist-artist-album">Lorn &bull; Anvil</span>
+              </div>
+            </div>
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+              data-amplitude-song-index="3">
+              <img src="https://amplitude-cdn.serversideup.net/img/album-art/we-are-to-answer.jpg" />
+
+              <div class="playlist-song-meta">
+                <span class="playlist-song-name">I Came Running</span>
+                <span class="playlist-artist-album">Ancient Astronauts &bull; We Are to Answer</span>
+              </div>
+            </div>
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+              data-amplitude-song-index="4">
+              <img src="https://amplitude-cdn.serversideup.net/img/album-art/soon-it-will-be-cold-enough.jpg" />
+
+              <div class="playlist-song-meta">
+                <span class="playlist-song-name">First Snow</span>
+                <span class="playlist-artist-album">Emancipator &bull; Soon It Will Be Cold Enough</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="white-player-playlist-controls">
+            <img data-amplitude-song-info="cover_art_url" class="playlist-album-art" />
+
+            <div class="playlist-controls">
+              <div class="playlist-meta-data">
+                <span data-amplitude-song-info="name" class="song-name"></span>
+                <span data-amplitude-song-info="artist" class="song-artist"></span>
+              </div>
+
+              <div class="playlist-control-wrapper">
+                <div class="amplitude-prev" id="playlist-previous"></div>
+                <div class="amplitude-play-pause" id="playlist-play-pause"></div>
+                <div class="amplitude-next" id="playlist-next"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </footer>
+    </div>
+    <div class="right">
+      <div class="song-to-add" song-to-add="0">
+        <img src="https://amplitude-cdn.serversideup.net/img/album-art/key.jpg" />
 
-    <script
+        <a class="add-to-playlist-button" song-to-add="0">
+          Add To Playlist
+        </a>
+      </div>
+
+      <div class="song-to-add" song-to-add="1">
+        <img src="https://amplitude-cdn.serversideup.net/img/album-art/guidance.jpg" />
+
+        <a class="add-to-playlist-button" song-to-add="1">
+          Add To Playlist
+        </a>
+      </div>
+
+      <div class="song-to-add" song-to-add="2">
+        <img src="https://amplitude-cdn.serversideup.net/img/album-art/die-digital.jpg" />
+
+        <a class="add-to-playlist-button" song-to-add="2">
+          Add To Playlist
+        </a>
+      </div>
+
+      <div class="song-to-add" song-to-add="3">
+        <img src="https://amplitude-cdn.serversideup.net/img/album-art/we-are-but-hunks-of-wood.jpg" />
+
+        <a class="add-to-playlist-button" song-to-add="3">
+          Add To Playlist
+        </a>
+      </div>
+
+      <div class="song-to-add" song-to-add="4">
+        <img src="https://amplitude-cdn.serversideup.net/img/album-art/from-dusk-to-dawn.jpg" />
+
+        <a class="add-to-playlist-button" song-to-add="4">
+          Add To Playlist
+        </a>
+      </div>
+
+      <div class="song-to-add" song-to-add="5">
+        <img src="https://amplitude-cdn.serversideup.net/img/album-art/soon-it-will-be-cold-enough.jpg" />
+
+        <a class="add-to-playlist-button" song-to-add="5">
+          Add To Playlist
+        </a>
+      </div>
+    </div>
+  </div>
+   <div class="clear"></div>
+  <footer>
+    <div class="row">
+      <div class="col-sm-12 text-center">
+        <p class="copyright">2026 &copy; Angel & The Dead Cowboys</p>
+        <ul class="list-inline">
+          <li class="list-inline-item">
+            <a href="https://www.instagram.com/angel.and.the.dead.cowboys/" target="blank" rel="noopener"
+              aria-label="Visit us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </li>
+          <li class="list-inline-item">
+            <a href="https://api.whatsapp.com/send?phone=+4369910393533" target="blank" rel="noopener"
+              aria-label="Send us a message"><i class="fa-brands fa-whatsapp"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+   <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
       crossorigin="anonymous"
     ></script>
-    <script src="https://kit.fontawesome.com/47ce1b6aad.js" crossorigin="anonymous"></script>
-    <script>
-      const allAudioPlayers = document.querySelectorAll('audio');
-      const allAudioContainers = document.querySelectorAll('h4');
-      function onAudioPlay(event) {
-        allAudioContainers.forEach((bg) => {
-          bg.style.backgroundColor = "#131313";
-        });
-        const playingAudio = event.target;
-        const container = playingAudio.closest('.audio').querySelector('h4');
-
-        if (container) {
-          container.style.backgroundColor = "#471111";
-          container.style.padding = "15px";
-        }
-
-        allAudioPlayers.forEach((audio) => {
-          if (audio !== playingAudio) {
-            audio.pause();
-            audio.style.backgroundColor = "transparent";
-          }
-        });
+  <script>
+    var songsToAdd = [{
+        "name": "Terrain",
+        "artist": "pg.lost",
+        "album": "Key",
+        "url": "https://amplitude-cdn.serversideup.net/songs/Terrain-pglost.mp3",
+        "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/key.jpg"
+      },
+      {
+        "name": "Vorel",
+        "artist": "Russian Circles",
+        "album": "Guidance",
+        "url": "assets/audio/Asteroids-2_range11.mp3",
+        "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/guidance.jpg"
+      },
+      {
+        "name": "Intro / Sweet Glory",
+        "artist": "Jimkata",
+        "album": "Die Digital",
+        "url": "https://amplitude-cdn.serversideup.net/songs/IntroSweetGlory-Jimkata.mp3",
+        "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/die-digital.jpg"
+      },
+      {
+        "name": "Offcut #6",
+        "artist": "Little People",
+        "album": "We Are But Hunks of Wood Remixes",
+        "url": "https://amplitude-cdn.serversideup.net/songs/Offcut6-LittlePeople.mp3",
+        "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/we-are-but-hunks-of-wood.jpg"
+      },
+      {
+        "name": "Dusk To Dawn",
+        "artist": "Emancipator",
+        "album": "Dusk To Dawn",
+        "url": "https://amplitude-cdn.serversideup.net/songs/DuskToDawn-Emancipator.mp3",
+        "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/from-dusk-to-dawn.jpg"
+      },
+      {
+        "name": "Anthem",
+        "artist": "Emancipator",
+        "album": "Soon It Will Be Cold Enough",
+        "url": "https://amplitude-cdn.serversideup.net/songs/Anthem-Emancipator.mp3",
+        "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/soon-it-will-be-cold-enough.jpg"
       }
+    ];
 
-      allAudioPlayers.forEach((player) => {
-        player.addEventListener("play", onAudioPlay);
+    Amplitude.init({
+      "songs": [{
+          "name": "Risin' High (feat Raashan Ahmad)",
+          "artist": "Ancient Astronauts",
+          "album": "We Are to Answer",
+          "url": "https://amplitude-cdn.serversideup.net/songs/Ancient Astronauts - Risin' High (feat Raashan Ahmad).mp3",
+          "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/we-are-to-answer.jpg"
+        },
+        {
+          "name": "The Gun",
+          "artist": "Lorn",
+          "album": "Ask The Dust",
+          "url": "https://amplitude-cdn.serversideup.net/songs/08 The Gun.mp3",
+          "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/ask-the-dust.jpg"
+        },
+        {
+          "name": "Anvil",
+          "artist": "Lorn",
+          "album": "Anvil",
+          "url": "https://amplitude-cdn.serversideup.net/songs/LORN - ANVIL.mp3",
+          "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/anvil.jpg"
+        },
+        {
+          "name": "I Came Running",
+          "artist": "Ancient Astronauts",
+          "album": "We Are to Answer",
+          "url": "https://amplitude-cdn.serversideup.net/songs/ICameRunning-AncientAstronauts.mp3",
+          "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/we-are-to-answer.jpg"
+        },
+        {
+          "name": "First Snow",
+          "artist": "Emancipator",
+          "album": "Soon It Will Be Cold Enough",
+          "url": "https://amplitude-cdn.serversideup.net/songs/FirstSnow-Emancipator.mp3",
+          "cover_art_url": "https://amplitude-cdn.serversideup.net/img/album-art/soon-it-will-be-cold-enough.jpg"
+        }
+      ]
+    });
+
+
+    /*
+      Shows the playlist
+    */
+    document.getElementsByClassName('show-playlist')[0].addEventListener('click', function () {
+      document.getElementById('white-player-playlist-container').classList.remove('slide-out-top');
+      document.getElementById('white-player-playlist-container').classList.add('slide-in-top');
+      document.getElementById('white-player-playlist-container').style.display = "block";
+    });
+
+    /*
+      Hides the playlist
+    */
+    document.getElementsByClassName('close-playlist')[0].addEventListener('click', function () {
+      document.getElementById('white-player-playlist-container').classList.remove('slide-in-top');
+      document.getElementById('white-player-playlist-container').classList.add('slide-out-top');
+      document.getElementById('white-player-playlist-container').style.display = "none";
+    });
+
+    /*
+      Gets all of the add to playlist buttons so we can
+      add some event listeners to actually add to playlist.
+    */
+    var addToPlaylistButtons = document.getElementsByClassName('add-to-playlist-button');
+
+    for (var i = 0; i < addToPlaylistButtons.length; i++) {
+      /*
+        Add an event listener to the add to playlist button.
+      */
+      addToPlaylistButtons[i].addEventListener('click', function () {
+        var songToAddIndex = this.getAttribute('song-to-add');
+
+        /*
+          Adds the song to Amplitude, appends the song to the display,
+          then rebinds all of the AmplitudeJS elements.
+        */
+        var newIndex = Amplitude.addSong(songsToAdd[songToAddIndex]);
+        appendToSongDisplay(songsToAdd[songToAddIndex], newIndex);
+        Amplitude.bindNewElements();
+
+        /*
+          Removes the container that contained the add to playlist button.
+        */
+        var songToAddRemove = document.querySelector('.song-to-add[song-to-add="' + songToAddIndex + '"]');
+        songToAddRemove.parentNode.removeChild(songToAddRemove);
       });
-    </script>
-  </body>
+    }
+
+    /*
+      Appends the song to the display.
+    */
+    function appendToSongDisplay(song, index) {
+      /*
+        Grabs the playlist element we will be appending to.
+      */
+      var playlistElement = document.querySelector('.white-player-playlist');
+
+      /*
+        Creates the playlist song element
+      */
+      var playlistSong = document.createElement('div');
+      playlistSong.setAttribute('class', 'white-player-playlist-song amplitude-song-container amplitude-play-pause');
+      playlistSong.setAttribute('data-amplitude-song-index', index);
+
+      /*
+        Creates the playlist song image element
+      */
+      var playlistSongImg = document.createElement('img');
+      playlistSongImg.setAttribute('src', song.cover_art_url);
+
+      /*
+        Creates the playlist song meta element
+      */
+      var playlistSongMeta = document.createElement('div');
+      playlistSongMeta.setAttribute('class', 'playlist-song-meta');
+
+      /*
+        Creates the playlist song name element
+      */
+      var playlistSongName = document.createElement('span');
+      playlistSongName.setAttribute('class', 'playlist-song-name');
+      playlistSongName.innerHTML = song.name;
+
+      /*
+        Creates the playlist song artist album element
+      */
+      var playlistSongArtistAlbum = document.createElement('span');
+      playlistSongArtistAlbum.setAttribute('class', 'playlist-song-artist');
+      playlistSongArtistAlbum.innerHTML = song.artist + ' &bull; ' + song.album;
+
+      /*
+        Appends the name and artist album to the playlist song meta.
+      */
+      playlistSongMeta.appendChild(playlistSongName);
+      playlistSongMeta.appendChild(playlistSongArtistAlbum);
+
+      /*
+        Appends the song image and meta to the song element
+      */
+      playlistSong.appendChild(playlistSongImg);
+      playlistSong.appendChild(playlistSongMeta);
+
+      /*
+        Appends the song element to the playlist
+      */
+      playlistElement.appendChild(playlistSong);
+    }
+  </script>
+</body>
+
 </html>
