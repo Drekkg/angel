@@ -393,6 +393,14 @@ div.white-player-playlist-song::after {
   display: table;
   clear: both; }
 
+  .now-playing {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #f83f7c;
+  }
+
 div.white-player-playlist-controls {
   
   border-radius: 8px;
@@ -413,7 +421,7 @@ div.white-player-playlist-controls {
       vertical-align: middle; }
       div.white-player-playlist-controls div.playlist-controls div.playlist-meta-data span.song-name {
         display: block;
-        color: #414344;
+        color: #e4d295;
         font-size: 20px;
         white-space: nowrap;
         overflow: hidden;
