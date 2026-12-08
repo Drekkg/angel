@@ -121,7 +121,7 @@
           </div>
 
           <div class="white-player-playlist">
-           
+
             <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
               data-amplitude-song-index="0">
               <img src="assets/images/damn_u.jpeg" />
@@ -222,7 +222,7 @@
                 <span class="playlist-artist-album">Friday Night in Fight Town</span>
               </div>
             </div>
-             <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
               data-amplitude-song-index="12">
               <img src="assets/images/white_walls.jpeg" />
               <div class="playlist-song-meta">
@@ -238,7 +238,7 @@
                 <span class="playlist-artist-album">Friday Night in Fight Town</span>
               </div>
             </div>
-             <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
+            <div class="white-player-playlist-song amplitude-song-container amplitude-play-pause"
               data-amplitude-song-index="14">
               <img src="assets/images/toothache.jpeg" />
 
@@ -298,7 +298,7 @@
           Add To Playlist
         </a>
       </div>
-       <div class="song-to-add" song-to-add="4">
+      <div class="song-to-add" song-to-add="4">
         <img src="assets/images/hideaway.jpeg" />
         <a class="add-to-playlist-button" song-to-add="4">
           Add To Playlist
@@ -354,7 +354,7 @@
         "url": "assets/audio/Asteroids-2_range11.mp3",
         "cover_art_url": "assets/images/asteroids.jpeg"
       },
-     
+
       {
         "name": "Circus Clown",
         "artist": "Angel & The Dead Cowboys",
@@ -369,7 +369,7 @@
         "url": "assets/audio/Don't_Drink_the_Water.mp3",
         "cover_art_url": "assets/images/dont_drink_the_water.jpeg"
       },
-        {
+      {
         "name": "Hideaway",
         "artist": "Angel & The Dead Cowboys",
         "album": "Friday Night in Fight Town",
@@ -383,7 +383,7 @@
         "url": "assets/audio/Wishing_Well.mp3",
         "cover_art_url": "assets/images/wishing_well.jpeg"
       },
-       {
+      {
         "name": "Moonlight",
         "artist": "Angel & The Dead Cowboys",
         "album": "Friday Night in Fight Town",
@@ -394,7 +394,51 @@
 
     ];
 
+    function syncMediaSession() {
+      if (!('mediaSession' in navigator)) return;
+
+      const song = Amplitude.getActiveSongMetadata();
+      if (!song || !song.name) return;
+
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: song.name,
+        artist: song.artist || '',
+        album: song.album || '',
+        artwork: song.cover_art_url ? [{
+          src: song.cover_art_url
+        }] : []
+      });
+
+      navigator.mediaSession.playbackState = 'playing';
+
+      navigator.mediaSession.setActionHandler('play', () => {
+        Amplitude.play();
+      });
+
+      navigator.mediaSession.setActionHandler('pause', () => {
+        Amplitude.pause();
+      });
+
+      navigator.mediaSession.setActionHandler('nexttrack', () => {
+        Amplitude.next();
+      });
+
+      navigator.mediaSession.setActionHandler('previoustrack', () => {
+        Amplitude.prev();
+      });
+    }
+
     Amplitude.init({
+     
+      "callbacks": {
+        "play": function () {
+          syncMediaSession();
+        },
+        "song_change": function () {
+          syncMediaSession();
+        }
+
+      },
       "songs": [{
           "name": "Damn U",
           "artist": "Angel & The Dead Cowboys",
@@ -451,49 +495,49 @@
           "url": "assets/audio/Game_Changers.mp3",
           "cover_art_url": "assets/images/game_changer.jpeg"
         },
-         {
-        "name": "Can't Stay Outta The Rain",
-        "artist": "Angel & The Dead Cowboys",
-        "album": "Friday Night in Fight Town",
-        "url": "assets/audio/Can't_Stay_Outta_the_Rain.mp3",
-        "cover_art_url": "assets/images/cant_stay_outta_the rain.jpeg"
-      },
         {
-        "name": "I Can't Get Enough",
-        "artist": "Angel & The Dead Cowboys",
-        "album": "Friday Night in Fight Town",
-        "url": "assets/audio/I_Can't_Get_Enough_HighRes_Aria_Master_(MTB_H1_W1).mp3",
-        "cover_art_url": "assets/images/i_cant_get_enough.jpeg"
-      },
-      {
-        "name": "Push 'n Pull",
-        "artist": "Angel & The Dead Cowboys",
-        "album": "Friday Night in Fight Town",
-        "url": "assets/audio/Push-n-Pull_range14.mp3",
-        "cover_art_url": "assets/images/push_n_pull.jpeg"
-      },
-       {
-        "name": "The Race",
-        "artist": "Angel & The Dead Cowboys",
-        "album": "Friday Night in Fight Town",
-        "url": "assets/audio/The_Race.mp3",
-        "cover_art_url": "assets/images/the_race.jpeg"
-      },
-       {
-        "name": "White Walls",
-        "artist": "Angel & The Dead Cowboys",
-        "album": "Friday Night in Fight Town",
-        "url": "assets/audio/White_Walls.mp3",
-        "cover_art_url": "assets/images/white_walls.jpeg"
-      },
-      {
-        "name": "Lord Help Me Now",
-        "artist": "Angel & The Dead Cowboys",
-        "album": "Friday Night in Fight Town",
-        "url": "assets/audio/Lord_Help_Me_Now_r2_range6.mp3",
-        "cover_art_url": "assets/images/lord_help_me_now.jpeg"
-      },
-      {
+          "name": "Can't Stay Outta The Rain",
+          "artist": "Angel & The Dead Cowboys",
+          "album": "Friday Night in Fight Town",
+          "url": "assets/audio/Can't_Stay_Outta_the_Rain.mp3",
+          "cover_art_url": "assets/images/cant_stay_outta_the rain.jpeg"
+        },
+        {
+          "name": "I Can't Get Enough",
+          "artist": "Angel & The Dead Cowboys",
+          "album": "Friday Night in Fight Town",
+          "url": "assets/audio/I_Can't_Get_Enough_HighRes_Aria_Master_(MTB_H1_W1).mp3",
+          "cover_art_url": "assets/images/i_cant_get_enough.jpeg"
+        },
+        {
+          "name": "Push 'n Pull",
+          "artist": "Angel & The Dead Cowboys",
+          "album": "Friday Night in Fight Town",
+          "url": "assets/audio/Push-n-Pull_range14.mp3",
+          "cover_art_url": "assets/images/push_n_pull.jpeg"
+        },
+        {
+          "name": "The Race",
+          "artist": "Angel & The Dead Cowboys",
+          "album": "Friday Night in Fight Town",
+          "url": "assets/audio/The_Race.mp3",
+          "cover_art_url": "assets/images/the_race.jpeg"
+        },
+        {
+          "name": "White Walls",
+          "artist": "Angel & The Dead Cowboys",
+          "album": "Friday Night in Fight Town",
+          "url": "assets/audio/White_Walls.mp3",
+          "cover_art_url": "assets/images/white_walls.jpeg"
+        },
+        {
+          "name": "Lord Help Me Now",
+          "artist": "Angel & The Dead Cowboys",
+          "album": "Friday Night in Fight Town",
+          "url": "assets/audio/Lord_Help_Me_Now_r2_range6.mp3",
+          "cover_art_url": "assets/images/lord_help_me_now.jpeg"
+        },
+        {
           "name": "Toothache",
           "artist": "Angel & The Dead Cowboys",
           "album": "Friday Night in Fight Town",
@@ -504,7 +548,7 @@
 
       ]
     });
-
+ 
 
     /*
       Shows the playlist
@@ -553,6 +597,13 @@
       });
     }
 
+    //add event listener to repeat song button
+    document.getElementById('repeat').addEventListener('click', function () {
+      Amplitude.setRepeatSong()
+    });
+
+
+
     /*
       Appends the song to the display.
     */
@@ -566,7 +617,8 @@
         Creates the playlist song element
       */
       var playlistSong = document.createElement('div');
-      playlistSong.setAttribute('class', 'white-player-playlist-song amplitude-song-container amplitude-play-pause');
+      playlistSong.setAttribute('class',
+        'white-player-playlist-song amplitude-song-container amplitude-play-pause');
       playlistSong.setAttribute('data-amplitude-song-index', index);
 
       /*
